@@ -80,8 +80,9 @@ All images resized to **224×224** and normalized using ImageNet stats.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/Lakshya759/monocular_Depth_Estimation.git
+cd 
+monocular_Depth_Estimation
 ```
 
 ### 2. Install dependencies
